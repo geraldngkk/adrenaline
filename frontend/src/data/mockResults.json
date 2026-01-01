@@ -1,0 +1,144 @@
+{
+  "interlaken": [
+    {
+      "emoji": "🪂",
+      "title": "Skydive Interlaken - Tandem Jump",
+      "description": "Freefall at 200 km/h with jaw-dropping views of Eiger, Mönch, and Jungfrau. The 4,000m jump gives you 45 seconds of pure adrenaline before the canopy opens to a serene glide over turquoise lakes.",
+      "location": "Skydive Interlaken, Wilderswil",
+      "distanceKm": 5,
+      "priceRange": "€380-450",
+      "nextStep": {
+        "type": "link",
+        "value": "https://www.skydiveinterlaken.ch/book"
+      }
+    },
+    {
+      "emoji": "🚁",
+      "title": "Canyon Swing Grindelwald",
+      "description": "The world's biggest canyon swing hurls you 90 meters into a glacial gorge at 120 km/h. Multiple jump styles from 'The Chair' to backwards dives. Not for the faint-hearted—but the views mid-swing are unforgettable.",
+      "location": "Outdoor Interlaken, Grindelwald",
+      "distanceKm": 20,
+      "priceRange": "€190-220",
+      "nextStep": {
+        "type": "link",
+        "value": "https://www.outdoor-interlaken.ch/canyon-swing"
+      }
+    },
+    {
+      "emoji": "🏔️",
+      "title": "Via Ferrata Mürren",
+      "description": "Scale sheer cliff faces on metal rungs with heart-stopping exposure over the Lauterbrunnen Valley. The route includes a dramatic suspension bridge and ends at a mountain hut with panoramic Alpine views.",
+      "location": "Mürren Via Ferrata",
+      "distanceKm": 15,
+      "priceRange": "€80-120",
+      "nextStep": {
+        "type": "website",
+        "value": "Visit muerren.swiss for guided tour bookings"
+      }
+    }
+  ],
+  "paris": [
+    {
+      "emoji": "🪂",
+      "title": "Paris Skydive - Peronne",
+      "description": "Experience the thrill of tandem skydiving just 90 minutes from Paris. Jump from 4,000m and enjoy 50 seconds of freefall over the stunning Picardy countryside before a gentle canopy ride back to earth.",
+      "location": "Aérodrome de Péronne, Saint-Quentin",
+      "distanceKm": 85,
+      "priceRange": "€280-350",
+      "nextStep": {
+        "type": "link",
+        "value": "https://www.parachutisme-paris.fr"
+      }
+    },
+    {
+      "emoji": "🧗",
+      "title": "Fontainebleau Bouldering",
+      "description": "World-famous bouldering destination with thousands of sandstone problems across magical forest settings. Routes range from beginner-friendly slabs to terrifying overhangs that have tested elite climbers for decades.",
+      "location": "Fontainebleau Forest",
+      "distanceKm": 55,
+      "priceRange": "€0-50",
+      "nextStep": {
+        "type": "website",
+        "value": "Free access. Rent crash pads from Karma shop in town."
+      }
+    }
+  ],
+  "zurich": [
+    {
+      "emoji": "🪂",
+      "title": "Skydive Switzerland - Reichenbach",
+      "description": "Tandem jump from a helicopter over the Swiss Alps. Leap from 4,000m with panoramic views of snow-capped peaks, glacial valleys, and emerald lakes. The ultimate Swiss adrenaline experience.",
+      "location": "Reichenbach, Berner Oberland",
+      "distanceKm": 75,
+      "priceRange": "€450-550",
+      "nextStep": {
+        "type": "link",
+        "value": "https://www.skydive.ch"
+      }
+    },
+    {
+      "emoji": "🏄",
+      "title": "River Surfing on the Limmat",
+      "description": "Yes, you can surf in Switzerland! The Limmat river creates a standing wave perfect for river surfing right in downtown Zurich. Join the local surf community for an urban adrenaline rush.",
+      "location": "Limmat River, Central Zurich",
+      "distanceKm": 0,
+      "priceRange": "€0-30",
+      "nextStep": {
+        "type": "website",
+        "value": "Bring your own board or rent from local surf shops"
+      }
+    },
+    {
+      "emoji": "🎿",
+      "title": "Glacier Crevasse Rappelling",
+      "description": "Descend into the blue ice of a real glacier crevasse on the Titlis. Professional guides lower you into otherworldly frozen chambers with stunning ice formations. A once-in-a-lifetime adventure.",
+      "location": "Titlis Glacier, Engelberg",
+      "distanceKm": 65,
+      "priceRange": "€180-250",
+      "nextStep": {
+        "type": "phone",
+        "value": "+41 41 639 50 50"
+      }
+    }
+  ],
+  "barcelona": [
+    {
+      "emoji": "🪂",
+      "title": "Skydive Empuriabrava",
+      "description": "Europe's largest skydiving center on the Costa Brava. Jump from 4,500m for the longest freefall in Spain—over 60 seconds of pure adrenaline with Mediterranean Sea and Pyrenees mountain views.",
+      "location": "Empuriabrava Aerodrome",
+      "distanceKm": 45,
+      "priceRange": "€260-320",
+      "nextStep": {
+        "type": "link",
+        "value": "https://www.skydiveempuriabrava.com"
+      }
+    },
+    {
+      "emoji": "🧗",
+      "title": "Montserrat Rock Climbing",
+      "description": "Iconic multi-pitch climbing on spectacular conglomerate towers. The unique rock formations offer everything from sport routes to exposed trad lines with views over Catalonia that'll take your breath away.",
+      "location": "Montserrat Natural Park",
+      "distanceKm": 35,
+      "priceRange": "€100-180",
+      "nextStep": {
+        "type": "website",
+        "value": "Guided climbs available through local companies"
+      }
+    }
+  ],
+  "default": [
+    {
+      "emoji": "🔍",
+      "title": "No activities found",
+      "description": "We couldn't find adrenaline activities matching your criteria in this area. Try expanding your search radius or selecting different activity types.",
+      "location": "N/A",
+      "distanceKm": 0,
+      "priceRange": "N/A",
+      "nextStep": {
+        "type": "inquiry",
+        "value": "Try searching with different filters"
+      }
+    }
+  ]
+}

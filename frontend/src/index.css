@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Custom theme colors from spec.md */
+:root {
+  --color-primary: #F97316;
+  --color-secondary: #1E40AF;
+  --color-background: #F9FAFB;
+  --color-text: #111827;
+}
